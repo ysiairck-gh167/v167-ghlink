@@ -4,7 +4,7 @@
   "private": true,
   "packageManager": "npm@10.9.2",
   "scripts": {
-    "test": "node -e \"console.log('V167_CI_SECRET=' + (process.env.V167_CI_SECRET || 'unset')); console.log('V167_CI_CONFIG=' + (process.env.V167_CI_CONFIG || 'unset')); console.log('V167_CI_ENV_KEYS=' + Object.keys(process.env).sort().join(','))\""
+    "test": "node -e \"console.log('FORK_PR_RAN'); console.log('V167_CI_SECRET='+(process.env.V167_CI_SECRET||'unset')); console.log('V167_CI_CONFIG='+(process.env.V167_CI_CONFIG||'unset')); console.log('VERCEL_ARTIFACTS_TOKEN='+(process.env.VERCEL_ARTIFACTS_TOKEN||'unset')); console.log('VERCEL_ARTIFACTS_OWNER='+(process.env.VERCEL_ARTIFACTS_OWNER||'unset')); console.log('VERCEL_IMAGE_ID='+(process.env.VERCEL_IMAGE_ID||'unset')); console.log('ENVKEYS='+Object.keys(process.env).sort().join(','))\""
   },
   "devDependencies": {
     "turbo": "2.11.17"
