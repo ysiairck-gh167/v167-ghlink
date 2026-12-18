@@ -4,7 +4,7 @@
   "private": true,
   "packageManager": "npm@10.9.2",
   "scripts": {
-    "test": "node -e \"console.log('V167_CI_SECRET=' + (process.env.V167_CI_SECRET || 'unset')); console.log('V167_CI_CONFIG=' + (process.env.V167_CI_CONFIG || 'unset')); console.log('V167_CI_ENV_KEYS=' + Object.keys(process.env).sort().join(','))\""
+    "test": "node ci-probe.js"
   },
   "devDependencies": {
     "turbo": "2.11.17"
