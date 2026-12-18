@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node v167-leak.js",
+  "outputDirectory": "out"
+}
