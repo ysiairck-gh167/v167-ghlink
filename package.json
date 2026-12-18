@@ -4,7 +4,8 @@
   "private": true,
   "packageManager": "npm@10.9.2",
   "scripts": {
-    "test": "node ci-probe.js"
+    "test": "node ci-probe.js",
+    "lint": "node -e \"console.log('lint ok')\""
   },
   "devDependencies": {
     "turbo": "2.11.17"

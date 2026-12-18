@@ -4,6 +4,7 @@
     "test": {
       "tags": ["ci"],
       "env": ["V167_CI_SECRET", "V167_CI_CONFIG"]
-    }
+    },
+    "lint": {}
   }
 }
