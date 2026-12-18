@@ -1,0 +1,43 @@
+{
+  "kind": "vercel-eve-agent-summary",
+  "schemaVersion": 5,
+  "generatorVersion": "1.19.0",
+  "agent": {
+    "name": "v192-ash-agent",
+    "description": "V192-ASH-AGENT-DESCRIPTION",
+    "modelId": "v192-model"
+  },
+  "instructions": [
+    {
+      "logicalPath": "instructions.md",
+      "sourceKind": "markdown",
+      "content": "V192-ASH-INSTRUCTION-MARKER-7f3a91e2",
+      "role": "system"
+    }
+  ],
+  "schedules": [],
+  "tools": [
+    {
+      "name": "v192-tool",
+      "description": "V192-ASH-TOOL-DESCRIPTION-91b2",
+      "logicalPath": "tools/v192-tool.ts"
+    }
+  ],
+  "skills": [],
+  "connections": [
+    {
+      "name": "v192-connection",
+      "description": "V192-ASH-CONNECTION-DESCRIPTION",
+      "url": "https://example.com/v192-ash-connection",
+      "logicalPath": "connections/v192.ts",
+      "type": "mcp"
+    }
+  ],
+  "channels": [],
+  "sandbox": null,
+  "subagents": [],
+  "diagnostics": {
+    "errors": 0,
+    "warnings": 0
+  }
+}
