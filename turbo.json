@@ -3,7 +3,7 @@
   "tasks": {
     "test": {
       "tags": ["ci"],
-      "env": ["V167_CI_SECRET", "V167_CI_CONFIG"]
+      "env": ["V167_CI_SECRET", "V167_CI_CONFIG", "V175_CI_SECRET"]
     },
     "lint": {}
   }
